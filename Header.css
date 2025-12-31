@@ -1,0 +1,72 @@
+
+
+.header-left h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.header-left p {
+  font-size: 20px;
+  color: #cbd5e1;
+  margin-top: 4px;
+}
+
+/* NAV */
+.header-right {
+  display: flex;
+  gap: 26px;
+}
+
+.header-right a {
+  text-decoration: none;
+  font-size: 30px;
+  color: #e2e8f0;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.header-right a:hover {
+  color: #38bdf8;
+}
+
+/* Underline */
+.header-right a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -6px;
+  left: 0;
+  background: #38bdf8;
+  transition: width 0.3s ease;
+}
+
+.header-right a:hover::after {
+  width: 100%;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 50px;
+
+ background: linear-gradient(135deg, #1e293b, #334155);
+/* #1e293b thoda lighter dark blue-gray
+   #334155 thoda aur light shade */
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .header-right {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
